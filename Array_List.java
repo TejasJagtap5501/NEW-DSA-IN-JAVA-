@@ -50,3 +50,12 @@ public class Array_List {
 
     }
 }
+
+/******************************************************** */
+// list.add(10); // add
+// list.get(0); // access
+// list.set(0, 50); // update
+// list.remove(0); // delete
+// list.size(); // size
+// list.contains(10); // true/false
+// list.clear(); // remove all

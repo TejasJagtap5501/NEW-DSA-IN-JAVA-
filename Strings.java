@@ -111,7 +111,7 @@ public class Strings {
     // 2. FACE SIDE = NORTH , BACK SIDE = SOUTH , LEFT =WEST , RIGHT : EAST
     // 3. START ( X=0, Y=0)
     // 4. WHEN N=y++, S=y-- , E=x++ , W=x--
-    // 5.Note: 1.No need to use X1 ,Y1, X2, Y2 because X1 and X2 is 0
+    // 5.Note: 1.No need to use X1 ,Y1, X2, Y2 because X1 and Y1 is 0
     // 2. just calculate the value of x
     // 6. Note: Timecomplexity ( O(n)) because use only one for loop
 
@@ -402,7 +402,7 @@ public class Strings {
     public static void deci() {
         // Placeholder in String :Search on google
         float num = 3.14235f; // Write f after floating value
-        System.out.printf("Formated number is:%.2f", num);
+        System.out.printf("Formated number is:%.5f", num);
         System.out.println();
         System.out.println(Math.PI);
 
@@ -438,31 +438,31 @@ public class Strings {
 
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
-        // Create();
+        Create();
         // Input(sc);
-        // Length();
-        // Concat();
-        // Character();
-        // print();
-        // Palin();
-        // String a = "madamk";
-        // System.out.println(Palin2(a));
-        // Shortest();
-        // String_check();
+        Length();
+        Concat();
+        Character();
+        print();
+        Palin();
+        String a = "madamk";
+        System.out.println(Palin2(a));
+        Shortest();
+        String_check();
 
-        // String fruits[] = { "apple", "mango", "banana" };
-        // greatestString(fruits);
+        String fruits[] = { "apple", "mango", "banana" };
+        greatestString(fruits);
 
-        // StrBuilder();
+        StrBuilder();
 
-        // toUpper();
+        toUpper();
 
-        // Minimize();
-        // check();
-        // repla();
+        Minimize();
+        check();
+        repla();
 
-        // deci();
-        // logic();
+        deci();
+        logic();
         operation();
 
     }
@@ -498,3 +498,10 @@ public class Strings {
 // 🔹 Syntax
 
 // String.valueOf(value);
+
+// EG:
+// int num = 123;
+// String str = String.valueOf(num);
+// System.out.println(str);int num = 123;
+// String str = String.valueOf(num);
+// System.out.println(str);

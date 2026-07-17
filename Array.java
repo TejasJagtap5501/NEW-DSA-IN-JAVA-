@@ -256,7 +256,11 @@ public class Array {
         System.out.println(a);
         System.out.println(b.toString()); // When we declare variale with Integer we can use various function like
                                           // toString
+
     }
+    // Integer.parseInt() // String → int
+    // Integer.valueOf() // String → Integer
+    // Integer.compare() // comparison
 
     /*********************************************************** */
 
@@ -265,6 +269,12 @@ public class Array {
     // object is create which is wasted of memory
     // Note : String builder is use for that so save watage of memory in SB we
     // change the original String
+
+    // | Task | Code |
+    // | ------------------ | ---------------------------- |
+    // | print character | `System.out.println(c)` |
+    // | print ASCII value | `System.out.println((int)c)` |
+    // | convert int → char | `(char)num` |
 
     public static void A_to_Z() {
         StringBuilder b = new StringBuilder();

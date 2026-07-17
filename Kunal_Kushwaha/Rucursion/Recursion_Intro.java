@@ -14,7 +14,7 @@ public class Recursion_Intro {
     public static void main(String[] args) {
         // Recursion(5);
         /************************ */
-        // System.out.println(Fibo(6));
+        System.out.println(Fibo(6));
 
         /********************************* */
         int arr[] = { 1, 2, 3, 4, 5, 6, 7, 8 };
@@ -35,7 +35,7 @@ public class Recursion_Intro {
         // System.out.println(count(1010, 0));
 
         /************************************** */
-        System.out.println(Steps(14));
+        // System.out.println(Steps(14));
     }
 
     /******************************************************************** */
